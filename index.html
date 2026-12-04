@@ -4,51 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Faliq Atqan Fakhraya Awaludy</title>
-     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-     <header>
-        <div class="container">
-            <!--nama pojok kiri-->
-            <h1 class="logo">Faliq Atqan</h1>
-            <!-- navigation bar -->
-            <nav>
-                <ul class="menu">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <!-- A. NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="#home" class="logo">Faliq Atqan</a>
 
-       <!-- ================= B. HERO SECTION ================= -->
+      <nav class="menu">
+        <a href="#about"><span>01</span> About</a>
+        <a href="#skills"><span>02</span> Skills</a>
+        <a href="#projects"><span>03</span> Projects</a>
+        <a href="#contact" class="tombol-kecil">Contact</a>
+      </nav>
+    </div>
+  </header>
+   
+
+       <!-- B. HERO SECTION -->
     <section id="home" class="hero">
       <div class="container hero-isi">
 
         <!-- Kolom kiri: teks perkenalan -->
         <div class="hero-teks">
-          <!-- Titik Bentol Ijo (biar kek online)-->
-          <p class="status"><span class="titik"></span> Mahasiswa Semester 1 &middot; Universitas Pasundan</p>
-
-          <p class="sapaan">Perkenalkan, saya</p>
+          <p class="sapaan">Halo, saya</p>
           <h1>Faliq Atqan Fakhraya Awaludy</h1>
           <p class="peran">Mahasiswa Teknik Informatika</p>
 
           <p class="deskripsi">
-            Sedang membangun fondasi di dunia pemrograman dan pengembangan web,
-            dengan minat besar pada cyber security. Belajar langkah demi langkah,
-            satu proyek kecil pada satu waktu.
+          sedang membangun pondasi di dunia pemrograman dan pengembangan web, memiliki minat besar pada cyber security dan sedang belajar mandiri pada bidang tersebut.
           </p>
+
+          <!-- Dua tombol -->
+          <div class="tombol-grup">
+            <a href="#about" class="tombol tombol-gelap">About Me</a>
+            <a href="#contact" class="tombol tombol-garis">Contact Me</a>
+          </div>
         </div>
 
-        <!-- Kolom kiri: foto profil -->
+        <!-- Kolom kanan: foto profil -->
         <div class="hero-foto">
-        <img src="img/faliq.jpeg" alt="Foto profil Faliq Atqan Fakhraya Awaludy">
-            </div> 
+          <img src="img/faliq.jpeg" alt="Foto profil Faliq Atqan Fakhraya Awaludy">
+        </div>
 
+      </div>
+    </section>
+    <!-- C. ABOUT SECTION-->
+    <section id="about" class="">
+      <div class="container">
+        <p id="label">01 / About</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-isi">
+        <p>
+          saya faliq atqan fakhraya awaludy, mahasiswa semester awal teknik informatika di universitas pasundan disini saya membangun pondasi di dunia pemrograman dan teknologi informasi. Saat saya sedang membangun dasar-dasar pengembangan web, saya juga belajar perancangan basis data dan membiasakan diri mengelola kode secara rapi menggunakan VS Code dan GitHub.
+        </p>
 
+        <p>
+          Dalam pengembangan diri ke depan, saya memiliki ketertarikan khusus pada bidang <strong>Cyber Security</strong>. Meskipun masih berada pada tahap awal perkuliahan, saya memiliki motivasi tinggi untuk mendalami cara kerja sistem komputer, jaringan, serta keamanan aplikasi guna memahami berbagai potensi kerentanan dan metode pencegahannya. Selain menjalani aktivitas perkuliahan, saya juga meluangkan waktu untuk mengerjakan proyek-proyek pemrograman sederhana sebagai upaya mengasah kemampuan berpikir logis dan pemecahan masalah. Di luar kegiatan akademik, saya memiliki hobi berlari jarak 5 kilometer untuk menjaga kebugaran fisik, meningkatkan fokus, serta membangun kedisiplinan dalam menjalani aktivitas sehari-hari.
+        </p>
       </div>
     </section>
 </html>
