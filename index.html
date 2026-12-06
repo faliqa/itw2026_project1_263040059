@@ -12,10 +12,17 @@
     <div class="container navbar-isi">
       <a href="#home" class="logo">Faliq Atqan</a>
 
-      <nav class="menu">
-        <a href="#about"><span>01</span> About</a>
-        <a href="#skills"><span>02</span> Skills</a>
-        <a href="#projects"><span>03</span> Projects</a>
+      <input class="menu-checkbox" type="checkbox" id="menu-toggle" aria-label="Tampilkan atau sembunyikan menu navigasi">
+      <label class="menu-toggle" for="menu-toggle" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="menu" id="menu-utama">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
         <a href="#contact" class="tombol-kecil">Contact</a>
       </nav>
     </div>
@@ -51,19 +58,32 @@
       </div>
     </section>
     <!-- C. ABOUT SECTION-->
-    <section id="about" class="">
+    <section id="about" class="bagian">
       <div class="container">
-        <p id="label">01 / About</p>
+        <p id="label">About</p>
         <h2>About Me</h2>
-      </div>
-      <div class="about-isi">
-        <p>
-          saya faliq atqan fakhraya awaludy, mahasiswa semester awal teknik informatika di universitas pasundan disini saya membangun pondasi di dunia pemrograman dan teknologi informasi. Saat saya sedang membangun dasar-dasar pengembangan web, saya juga belajar perancangan basis data dan membiasakan diri mengelola kode secara rapi menggunakan VS Code dan GitHub.
-        </p>
+        <div class="about-isi">
+          <p>
+              saya faliq atqan fakhraya awaludy, mahasiswa semester awal teknik informatika di universitas pasundan disini saya membangun pondasi di dunia pemrograman dan teknologi informasi. Saat saya sedang membangun dasar-dasar pengembangan web, saya juga belajar perancangan basis data dan membiasakan diri mengelola kode secara rapi menggunakan VS Code dan GitHub.
+          </p>
 
-        <p>
-          Dalam pengembangan diri ke depan, saya memiliki ketertarikan khusus pada bidang <strong>Cyber Security</strong>. Meskipun masih berada pada tahap awal perkuliahan, saya memiliki motivasi tinggi untuk mendalami cara kerja sistem komputer, jaringan, serta keamanan aplikasi guna memahami berbagai potensi kerentanan dan metode pencegahannya. Selain menjalani aktivitas perkuliahan, saya juga meluangkan waktu untuk mengerjakan proyek-proyek pemrograman sederhana sebagai upaya mengasah kemampuan berpikir logis dan pemecahan masalah. Di luar kegiatan akademik, saya memiliki hobi berlari jarak 5 kilometer untuk menjaga kebugaran fisik, meningkatkan fokus, serta membangun kedisiplinan dalam menjalani aktivitas sehari-hari.
-        </p>
+          <p>
+              Dalam pengembangan diri ke depan, saya memiliki ketertarikan khusus pada bidang <strong>Cyber Security</strong>. Meskipun masih berada pada tahap awal perkuliahan, saya memiliki motivasi tinggi untuk mendalami cara kerja sistem komputer, jaringan, serta keamanan aplikasi guna memahami berbagai potensi kerentanan dan metode pencegahannya. Selain menjalani aktivitas perkuliahan, saya juga meluangkan waktu untuk mengerjakan proyek-proyek pemrograman sederhana sebagai upaya mengasah kemampuan berpikir logis dan pemecahan masalah. Di luar kegiatan akademik, saya memiliki hobi berlari jarak 5 kilometer untuk menjaga kebugaran fisik, meningkatkan fokus, serta membangun kedisiplinan dalam menjalani aktivitas sehari-hari.
+            </p>
+        </div>
+      </div>
+
+      <div class="about penghargaan">
+          <div class="kotak">
+              <strong>2</strong>
+              <span> sertifikat penghargaan</span>
+          </div>
+          <div>
+              <strong>6</strong>
+              <span>studi kasus logika yang diselesaikan</span>
+          </div>
       </div>
     </section>
+
+    </body>
 </html>

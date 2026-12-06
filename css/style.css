@@ -1,10 +1,10 @@
 /* ---------- 1. PENGATURAN DASAR ---------- */
 :root {
-  --warna-latar: #faf8f4;
+  --warna-latar: #f9f6e9c6;
   --warna-latar-abu: #f0ede6;
-  --warna-teks: #161616;
+  --warna-teks: #000000;
   --warna-teks-pudar: #666666;
-  --warna-aksen: #e4572e;
+  --warna-aksen: #808080;
   --warna-garis: #d9d5cb;
 }
 
@@ -90,6 +90,11 @@ h3 {
   gap: 28px;
 }
 
+.menu-checkbox,
+.menu-toggle {
+  display: none;
+}
+
 .menu a {
   font-size: 0.95rem;
   transition: color 0.2s;
@@ -115,8 +120,9 @@ h3 {
 }
 
 .menu a.tombol-kecil:hover {
-  background-color: var(--warna-aksen);
-  color: #ffffff;
+  background-color: #ffffff;
+  color: var(--warna-teks);
+  border: 1px solid var(--warna-teks);
 }
 
 .hero {
@@ -175,4 +181,273 @@ h3 {
   background-color: var(--warna-latar-abu);
   border: 2px dashed var(--warna-garis);
   color: var(--warna-teks-pudar);
+}
+
+/* pertombol-tombolan */
+
+.tombol-grup {
+  display: flex;
+  gap: 14px;
+}
+
+.tombol {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 40px;
+  border: 1px solid var(--warna-teks);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.tombol-gelap {
+  background-color: var(--warna-teks);
+  color: #ffffff;
+}
+
+.tombol-gelap:hover {
+  background-color: #ffffff;
+  color: var(--warna-teks);
+  border-color: var(--warna-teks);
+}
+
+.tombol-garis:hover {
+  background-color: var(--warna-teks);
+  color: #ffffff;
+}
+
+.tombol-terang {
+  background-color: #ffffff;
+  color: var(--warna-teks);
+  border-color: #ffffff;
+}
+
+.tombol-terang:hover {
+  background-color: var(--warna-aksen);
+  border-color: var(--warna-aksen);
+  color: #ffffff;
+}
+
+/* ---------- 3. BAGIAN ABOUT ---------- */
+
+.bagian {
+  padding: 70px 0;
+}
+
+#label {
+  color: var(--warna-teks-pudar);
+  margin-bottom: 8px;
+}
+
+.about-isi {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  color: var(--warna-teks-pudar);
+}
+
+.about.penghargaan {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 90%;
+  max-width: 1100px;
+  margin: 32px auto 0;
+}
+
+.about.penghargaan > div {
+  flex: 1;
+  min-width: 0;
+  min-height: 130px;
+  padding: 20px;
+  border: 1px solid var(--warna-garis);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.about.penghargaan strong,
+.about.penghargaan span {
+  display: block;
+}
+
+.about.penghargaan strong {
+  font-size: 2rem;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* ---------- 4. RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
+
+  .menu {
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero-isi {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .hero-foto {
+    width: 70%;
+  }
+
+  .about-isi {
+    grid-template-columns: 1fr;
+  }
+
+  .about.penghargaan {
+    width: 92%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+
+  .navbar-isi {
+    height: auto;
+    min-height: 70px;
+    flex-wrap: wrap;
+    gap: 0;
+    padding: 10px 0;
+  }
+
+  .menu-checkbox {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    padding: 8px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-checkbox:focus-visible + .menu-toggle {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: #3b82f6;
+    transition: transform 0.2s, opacity 0.2s;
+  }
+
+  .menu-checkbox:checked + .menu-toggle span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-checkbox:checked + .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-checkbox:checked + .menu-toggle span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .menu {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-top: 8px;
+  }
+
+  .menu-checkbox:checked ~ .menu {
+    display: flex;
+  }
+
+  .menu a {
+    font-size: 0.85rem;
+    padding: 10px 4px;
+  }
+
+  .menu a.tombol-kecil {
+    align-self: flex-start;
+    margin: 4px 0;
+  }
+
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero-isi {
+    gap: 24px;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .peran {
+    font-size: 1rem;
+  }
+
+  .deskripsi {
+    margin-bottom: 24px;
+  }
+
+  .tombol-grup {
+    flex-direction: column;
+  }
+
+  .tombol {
+    text-align: center;
+  }
+
+  .hero-foto {
+    width: 100%;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .bagian {
+    padding: 50px 0;
+  }
+
+  .about.penghargaan {
+    flex-direction: column;
+  }
+
+  .about.penghargaan > div {
+    width: 100%;
+  }
 }
