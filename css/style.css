@@ -1,4 +1,6 @@
 /* ---------- 1. PENGATURAN DASAR ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
+
 :root {
   --warna-latar: #f9f6e9c6;
   --warna-latar-abu: #f0ede6;
@@ -278,7 +280,74 @@ h3 {
   font-family: Georgia, "Times New Roman", serif;
 }
 
-/* ---------- 4. RESPONSIVE ---------- */
+.loading-skill {
+  width: 100%;
+  max-width: 360px;
+  height: 24px;
+  padding: 3px;
+  border: 2px solid #111111;
+  background-color: #ffffff;
+}
+
+.loading-skill-fill {
+  height: 100%;
+  width: 0%;
+  background-color: #111111;
+  animation: loading 2s linear forwards;
+}
+
+.skill-item {
+  margin-top: 20px;
+}
+
+.skill-item p {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: var(--warna-teks-pudar);
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 360px;
+  font-family: "Smooch Sans", sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--warna-teks-pudar);
+}
+
+.skill-info p,
+.skill-info span {
+  margin-bottom: 8px;
+}
+
+.loading-skill-fill.html-css {
+  animation-name: loading-html-css;
+}
+
+.loading-skill-fill.javascript {
+  animation-name: loading-javascript;
+}
+
+@keyframes loading-html-css {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 73%;
+  }
+}
+
+@keyframes loading-javascript {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 10%;
+  }
+}
+/* ---------- 6. RESPONSIVE ---------- */
 
 @media (max-width: 768px) {
   .container {
@@ -449,5 +518,16 @@ h3 {
 
   .about.penghargaan > div {
     width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .loading-skill,
+  .skill-info {
+    max-width: 100%;
+  }
+
+  .skill-info {
+    font-size: 21px;
   }
 }
