@@ -280,6 +280,8 @@ h3 {
   font-family: Georgia, "Times New Roman", serif;
 }
 
+/* ---------- 4. BAGIAN SKILL ---------- */
+
 .loading-skill {
   width: 100%;
   max-width: 360px;
@@ -330,6 +332,10 @@ h3 {
   animation-name: loading-javascript;
 }
 
+.loading-skill-fill.sql {
+  animation-name: loading-sql;
+}
+
 @keyframes loading-html-css {
   from {
     width: 0%;
@@ -345,6 +351,24 @@ h3 {
   }
   to {
     width: 10%;
+  }
+}
+
+.sql {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 40%;
+  }
+}
+
+@keyframes loading-sql {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 40%;
   }
 }
 /* ---------- 6. RESPONSIVE ---------- */
@@ -424,7 +448,7 @@ h3 {
   }
 
   .menu-checkbox:focus-visible + .menu-toggle {
-    outline: 2px solid #3b82f6;
+    outline: 2px solid #ffffff;
     outline-offset: 2px;
   }
 
@@ -433,7 +457,7 @@ h3 {
     width: 22px;
     height: 2px;
     border-radius: 2px;
-    background-color: #3b82f6;
+    background-color: #000000;
     transition: transform 0.2s, opacity 0.2s;
   }
 
