@@ -371,6 +371,20 @@ h3 {
     width: 40%;
   }
 }
+/* -- project gw -- */
+.project {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+/* -- contact me -- */
+.contact_me {
+  padding: 70px 0;
+  background-color: var(--warna-latar-abu);
+  text-align: center;
+}
+
+
 /* ---------- 6. RESPONSIVE ---------- */
 
 @media (max-width: 768px) {
