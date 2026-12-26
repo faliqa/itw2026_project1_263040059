@@ -1,4 +1,7 @@
-/* ---------- 1. PENGATURAN DASAR ---------- */
+/* =========================================================
+   01. PENGATURAN DASAR
+   Variabel warna, reset elemen, container, dan tipografi
+   ========================================================= */
 @import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
 
 :root {
@@ -64,7 +67,10 @@ h3 {
   margin-bottom: 10px;
 }
 
-/* ---------- 2. NAVIGATION BAR ---------- */
+/* =========================================================
+   02. NAVIGATION BAR
+   Logo, menu desktop, tombol Contact, dan hamburger mobile
+   ========================================================= */
 
 .navbar {
   position: sticky;
@@ -127,6 +133,11 @@ h3 {
   border: 1px solid var(--warna-teks);
 }
 
+/* =========================================================
+   03. HERO SECTION
+   Teks perkenalan, foto profil, dan grup tombol
+   ========================================================= */
+
 .hero {
   padding: 90px 0;
 }
@@ -185,8 +196,7 @@ h3 {
   color: var(--warna-teks-pudar);
 }
 
-/* pertombol-tombolan */
-
+/* --- Grup dan gaya tombol Hero --- */
 .tombol-grup {
   display: flex;
   gap: 14px;
@@ -228,7 +238,10 @@ h3 {
   color: #ffffff;
 }
 
-/* ---------- 3. BAGIAN ABOUT ---------- */
+/* =========================================================
+   04. ABOUT SECTION
+   Teks tentang diri dan kotak penghargaan
+   ========================================================= */
 
 .bagian {
   padding: 70px 0;
@@ -280,7 +293,10 @@ h3 {
   font-family: Georgia, "Times New Roman", serif;
 }
 
-/* ---------- 4. BAGIAN SKILL ---------- */
+/* =========================================================
+   05. SKILLS SECTION
+   Informasi skill dan animasi batang loading
+   ========================================================= */
 
 .loading-skill {
   width: 100%;
@@ -354,15 +370,6 @@ h3 {
   }
 }
 
-.sql {
-  from {
-    width: 0%;
-  }
-  to {
-    width: 40%;
-  }
-}
-
 @keyframes loading-sql {
   from {
     width: 0%;
@@ -371,21 +378,40 @@ h3 {
     width: 40%;
   }
 }
-/* -- project gw -- */
-.project {
+
+/* =========================================================
+   06. PROJECTS SECTION
+   Daftar kartu project
+   ========================================================= */
+
+.project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 20px;
 }
-/* -- contact me -- */
+
+.project-item {
+  padding: 20px;
+  border: 1px solid var(--warna-garis);
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+/* =========================================================
+   07. CONTACT SECTION
+   Bagian kontak paling bawah halaman
+   ========================================================= */
+
 .contact_me {
   padding: 70px 0;
   background-color: var(--warna-latar-abu);
   text-align: center;
 }
 
-
-/* ---------- 6. RESPONSIVE ---------- */
+/* =========================================================
+   08. RESPONSIVE
+   Aturan untuk tablet dan layar mobile
+   ========================================================= */
 
 @media (max-width: 768px) {
   .container {
@@ -499,8 +525,18 @@ h3 {
   .about.penghargaan {
     width: 92%;
   }
+
+  .loading-skill,
+  .skill-info {
+    max-width: 100%;
+  }
+
+  .skill-info {
+    font-size: 21px;
+  }
 }
 
+/* --- Penyesuaian khusus layar 480px ke bawah --- */
 @media (max-width: 480px) {
   body {
     font-size: 16px;
@@ -557,16 +593,5 @@ h3 {
 
   .about.penghargaan > div {
     width: 100%;
-  }
-}
-
-@media (max-width: 768px) {
-  .loading-skill,
-  .skill-info {
-    max-width: 100%;
-  }
-
-  .skill-info {
-    font-size: 21px;
   }
 }
