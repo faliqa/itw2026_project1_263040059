@@ -392,8 +392,87 @@ h3 {
     width: 92%;
   }
 
+  .navbar-isi {
+    height: auto;
+    min-height: 70px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+
+  .menu-checkbox {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    padding: 8px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-checkbox:focus-visible + .menu-toggle {
+    outline: 2px solid var(--warna-teks);
+    outline-offset: 2px;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: var(--warna-teks);
+    transition: transform 0.2s, opacity 0.2s;
+  }
+
+  .menu-checkbox:checked + .menu-toggle span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-checkbox:checked + .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-checkbox:checked + .menu-toggle span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
   .menu {
-    gap: 12px;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-top: 8px;
+  }
+
+  .menu-checkbox:checked ~ .menu {
+    display: flex;
+  }
+
+  .menu a {
+    width: 100%;
+    padding: 12px 4px;
+  }
+
+  .menu a.tombol-kecil {
+    width: auto;
+    align-self: flex-start;
+    margin: 6px 0;
   }
 
   .hero {
@@ -427,87 +506,9 @@ h3 {
     font-size: 16px;
   }
 
-  .navbar-isi {
-    height: auto;
-    min-height: 70px;
-    flex-wrap: wrap;
-    gap: 0;
-    padding: 10px 0;
-  }
-
-  .menu-checkbox {
-    display: block;
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-
-  .menu-toggle {
-    display: flex;
-    width: 40px;
-    height: 40px;
-    margin-left: auto;
-    padding: 8px;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    border: 0;
-    border-radius: 6px;
-    background: transparent;
-    cursor: pointer;
-  }
-
-  .menu-checkbox:focus-visible + .menu-toggle {
-    outline: 2px solid #ffffff;
-    outline-offset: 2px;
-  }
-
-  .menu-toggle span {
-    display: block;
-    width: 22px;
-    height: 2px;
-    border-radius: 2px;
-    background-color: #000000;
-    transition: transform 0.2s, opacity 0.2s;
-  }
-
-  .menu-checkbox:checked + .menu-toggle span:first-child {
-    transform: translateY(7px) rotate(45deg);
-  }
-
-  .menu-checkbox:checked + .menu-toggle span:nth-child(2) {
-    opacity: 0;
-  }
-
-  .menu-checkbox:checked + .menu-toggle span:last-child {
-    transform: translateY(-7px) rotate(-45deg);
-  }
-
-  .menu {
-    width: 100%;
-    display: none;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    padding-top: 8px;
-  }
-
-  .menu-checkbox:checked ~ .menu {
-    display: flex;
-  }
-
   .menu a {
     font-size: 0.85rem;
     padding: 10px 4px;
-  }
-
-  .menu a.tombol-kecil {
-    align-self: flex-start;
-    margin: 4px 0;
   }
 
   .hero {
