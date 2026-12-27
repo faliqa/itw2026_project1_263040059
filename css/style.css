@@ -405,7 +405,106 @@ h3 {
 .contact_me {
   padding: 70px 0;
   background-color: var(--warna-latar-abu);
+}
+
+.contact-container {
+  max-width: 760px;
+}
+
+.contact-heading {
+  margin-bottom: 28px;
   text-align: center;
+}
+
+.contact-heading h2 {
+  margin-bottom: 12px;
+}
+
+.contact-heading > p:last-child {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--warna-teks-pudar);
+}
+
+.contact-form {
+  padding: 32px;
+  border: 1px solid var(--warna-garis);
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--warna-garis);
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: var(--warna-teks);
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-form input {
+  height: 48px;
+  padding: 0 14px;
+}
+
+.contact-form textarea {
+  min-height: 150px;
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--warna-aksen);
+  box-shadow: 0 0 0 3px rgba(128, 128, 128, 0.16);
+}
+
+.contact-form button {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: var(--warna-teks);
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.contact-form button:hover {
+  background: var(--warna-teks-pudar);
+  transform: translateY(-1px);
+}
+
+.contact-form button:focus-visible {
+  outline: 2px solid var(--warna-teks);
+  outline-offset: 3px;
 }
 
 /* =========================================================
@@ -593,5 +692,22 @@ h3 {
 
   .about.penghargaan > div {
     width: 100%;
+  }
+
+  .contact_me {
+    padding: 50px 0;
+  }
+
+  .contact-container {
+    width: 92%;
+  }
+
+  .contact-form {
+    padding: 20px 16px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
 }
