@@ -5,12 +5,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
 
 :root {
-  --warna-latar: #f9f6e9c6;
-  --warna-latar-abu: #f0ede6;
+  --warna-latar: #5a6f78c6;
+  --warna-latar-abu: #ffffff;
   --warna-teks: #000000;
-  --warna-teks-pudar: #494848;
+  --warna-teks-pudar: #ffffff;
   --warna-aksen: #808080;
-  --warna-garis: #d9d5cb;
+  --warna-garis: #313030;
 }
 
 
