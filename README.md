@@ -7,7 +7,7 @@
 ## Deskripsi
 hallo semuanya, perkenalkan saya faliq, saya disini bertujuan untuk membuat project portofolio untuk diri saya sendiri yang akan saya gunakan kedepannya untuk porto saya, yang menjelelaskan tentang saya beserta skill apa saja yang saya miliki
 ## Desain
-- Palet warna :crean+kuning (karna terlihat hangat)
+- Palet warna :semen (suka gelap)
 - Font : Smooch Sans (font game)
 ## Kredit aset
 -
